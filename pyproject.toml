@@ -9,6 +9,7 @@ authors = [
 requires-python = ">=3.13"
 dependencies = [
     "matplotlib>=3.11.1",
+    "mlxtend>=0.25.0",
     "numpy>=2.5.3",
     "pandas>=3.0.5",
     "pynput>=1.8.2",
@@ -22,3 +23,8 @@ data-mining = "data_mining:main"
 [build-system]
 requires = ["uv_build>=0.12.5,<0.13.0"]
 build-backend = "uv_build"
+
+[tool.uv.workspace]
+members = [
+    "LAB_5",
+]
