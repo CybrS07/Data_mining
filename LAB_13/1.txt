@@ -1,0 +1,19 @@
+LAB 16  Association Rules & Lift — [Part 2 ]
+Estimated time: 1.5 hours
+Tools / Platforms
+mlxtend (association rules) · pandas
+Recommended Dataset (free & public)
+Frequent itemsets produced in Lab 15.
+Pre-Lab Preparation (before lab)
+Review confidence vs lift distinction.
+Step-by-Step Activities
+Task A — Generate rules
+Run association_rules(); sort by lift.
+Interpret the top 3 rules in plain English.
+Task B — Spot the fakes 3. Find a rule with high confidence but lift near 1.0.
+Expected Output / Visualization
+A rules table with support/confidence/lift and at least one genuinely actionable {A} → {B} rule.
+Critical Thinking Question
+Find a high-confidence, lift~1.0 rule. Why is it statistically boring despite the impressive confidence? What does lift reveal that confidence hides?
+Stretch Challenge (bonus)
+Filter out redundant rules (rules whose consequent is implied by a more general rule) and report how many remain.
