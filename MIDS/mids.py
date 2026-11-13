@@ -21,7 +21,7 @@ from sklearn.neighbors import KNeighborsClassifier
 from sklearn.naive_bayes import GaussianNB
 from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, confusion_matrix
 
-df = pd.read_csv("C:\\Users\\Micheal\\Desktop\\UNDER WORKING\\Data_mining\\MIDS\\NightFest_ticket_audit.csv")
+df = pd.read_csv(r"C:\Users\Micheal\Desktop\WORK\Data_mining\MIDS\NightFest_ticket_audit.csv")
 print(df.shape)
 print(df.head())
 
