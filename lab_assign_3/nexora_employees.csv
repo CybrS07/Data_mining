@@ -1,0 +1,119 @@
+emp_id,department,job_level,office_floor,tenure_years
+E001,Engineering,Junior,3,3.5
+E002,Data Science,Manager,4,2.9
+E003,Engineering,Junior,3,5.7
+E004,Sales,Junior,1,1.1
+E005,Data Science,Mid,4,0.7
+E006,Engineering,Junior,3,2.2
+E007,Finance,Mid,6,6.9
+E008,Sales,Mid,1,1.5
+E009,Finance,Senior,6,1.6
+E010,Marketing,Senior,2,12.9
+E011,Engineering,Mid,5,2.7
+E012,Marketing,Mid,2,7.3
+E013,Engineering,Manager,3,11.4
+E014,Engineering,Junior,3,8.8
+E015,Data Science,Manager,4,2.5
+E016,Marketing,Junior,2,1.9
+E017,Engineering,Junior,5,0.1
+E018,Finance,Manager,6,0.8
+E019,Human Resources,Mid,6,2.8
+E020,Finance,Senior,6,3.5
+E021,Data Science,Mid,4,11.0
+E022,Engineering,Senior,3,3.5
+E023,Sales,Junior,1,3.0
+E024,Sales,Junior,1,0.1
+E025,Sales,Junior,1,12.1
+E026,Sales,Mid,1,2.0
+E027,Sales,Senior,1,1.4
+E028,Engineering,Senior,3,13.4
+E029,Sales,Senior,1,1.6
+E030,Engineering,Junior,5,1.8
+E031,Sales,Junior,1,3.7
+E032,Marketing,Junior,2,4.0
+E033,Engineering,Junior,5,3.1
+E034,Customer Support,Mid,1,2.3
+E035,Marketing,Junior,2,1.9
+E036,Sales,Junior,1,4.8
+E037,Finance,Mid,6,4.6
+E038,Data Science,Manager,4,2.0
+E039,Data Science,Mid,4,2.5
+E040,Finance,Mid,6,6.4
+E041,Data Science,Junior,4,1.6
+E042,Sales,Mid,1,2.0
+E043,Customer Support,Senior,1,0.7
+E044,Engineering,Senior,3,2.1
+E045,Engineering,Senior,5,2.3
+E046,Customer Support,Mid,1,6.6
+E047,Engineering,Junior,5,4.5
+E048,Human Resources,Mid,6,2.7
+E049,Engineering,Junior,3,5.0
+E050,Engineering,Junior,3,7.5
+E051,Sales,Senior,1,10.7
+E052,Finance,Manager,6,2.3
+E053,Marketing,Mid,2,10.8
+E054,Sales,Senior,1,4.2
+E055,Marketing,Junior,2,0.1
+E056,Data Science,Mid,4,9.9
+E057,Customer Support,Mid,1,1.6
+E058,Engineering,Senior,5,15.8
+E059,Engineering,Mid,5,4.2
+E060,Customer Support,Manager,1,2.8
+E061,Human Resources,Junior,6,3.2
+E062,Customer Support,Mid,1,5.8
+E063,Human Resources,Mid,6,6.5
+E064,Data Science,Mid,4,2.1
+E065,Data Science,Mid,4,5.8
+E066,Engineering,Mid,5,3.1
+E067,Human Resources,Mid,6,1.3
+E068,Human Resources,Mid,6,4.0
+E069,Finance,Mid,6,2.5
+E070,Engineering,Mid,5,2.9
+E071,Customer Support,Junior,1,6.3
+E072,Data Science,Mid,4,3.1
+E073,Marketing,Mid,2,3.3
+E074,Sales,Mid,1,4.8
+E075,Customer Support,Mid,1,5.2
+E076,Sales,Mid,1,3.3
+E077,Engineering,Mid,3,16.5
+E078,Human Resources,Manager,6,2.6
+E079,Engineering,Junior,3,8.3
+E080,Data Science,Senior,4,2.2
+E081,Marketing,Mid,2,1.0
+E082,Sales,Junior,1,4.1
+E083,Finance,Senior,6,1.8
+E084,Marketing,Manager,2,5.8
+E085,Finance,Junior,6,6.5
+E086,Human Resources,Senior,6,2.7
+E087,Customer Support,Mid,1,5.3
+E088,Data Science,Mid,4,2.4
+E089,Finance,Junior,6,14.0
+E090,Marketing,Junior,2,13.2
+E091,Engineering,Mid,3,5.7
+E092,Marketing,Junior,2,4.7
+E093,Sales,Junior,1,1.6
+E094,Sales,Senior,1,4.4
+E095,Engineering,Manager,5,5.1
+E096,Customer Support,Manager,1,2.3
+E097,Data Science,Mid,4,0.8
+E098,Customer Support,Junior,1,11.6
+E099,Engineering,Junior,5,3.2
+E100,Sales,Junior,1,3.8
+E101,Marketing,Senior,2,1.7
+E102,Engineering,Senior,5,10.4
+E103,Engineering,Junior,3,4.4
+E104,Engineering,Senior,5,3.1
+E105,Finance,Manager,6,2.6
+E106,Finance,Junior,6,2.6
+E107,Engineering,Junior,3,4.0
+E108,Marketing,Junior,2,3.0
+E109,Data Science,Mid,4,1.5
+E110,Marketing,Mid,2,0.7
+E111,Engineering,Mid,3,1.9
+E112,Customer Support,Senior,1,4.9
+E113,Engineering,Junior,3,6.7
+E114,Sales,Mid,1,2.4
+E115,Data Science,Manager,4,3.1
+E116,Marketing,Senior,2,2.3
+E117,Sales,Junior,1,4.4
+E118,Engineering,Manager,3,4.4
